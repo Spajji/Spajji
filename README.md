@@ -70,6 +70,14 @@ Coming Soon...
 
 ## 📫 Connect With Me
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Spajji&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Spajji&layout=compact&theme=tokyonight)
+
+
 - GitHub: https://github.com/Spajji
 
 ---
